@@ -91,3 +91,34 @@ This project strengthened Java programming skills and understanding of DSA conce
 1. Clone the repository:  
    ```bash
    git clone <your-repo-url>
+
+ Option 2: Using Visual Studio Code (VS Code)
+
+  Clone the repository:
+      ```bash
+
+     git clone <your-repo-url>
+
+
+Open the project folder in VS Code.
+
+Install the following extensions if not already installed:
+
+Java Extension Pack (includes Language Support for Java, Debugger, Maven, etc.)
+
+Make sure Java JDK is installed and configured in your system PATH.
+
+Open Main.java.
+
+Click Run (or right-click → Run Java) to start the game.
+
+Enter player names and start playing!
+
+💡 Tip: You can also run the project from terminal:
+
+    cd <project-folder>
+    javac *.java
+    java Main
+
+
+This will compile all .java files and launch the game in a console window (GUI will appear if using Swing).
